@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Vinewood Chef KDS</title>
+    <meta name="theme-color" content="#170306" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <!-- Tailwind CSS CDN for instant styling in Chef App without complex PostCSS pipeline -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              vinewood: {
+                darkest: '#140205',
+                darker: '#1E0408',
+                dark: '#28080F',
+                maroon: '#84353F',
+                lightMaroon: '#9C414B',
+                gold: '#D4AF37'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap');
+      * {
+        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .font-mono {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      html, body, #root {
+        height: 100%;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        overscroll-behavior: none;
+      }
+      body {
+        background-color: #170306;
+        color: #FFF5F5;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.2);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #84353F;
+        border-radius: 9999px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

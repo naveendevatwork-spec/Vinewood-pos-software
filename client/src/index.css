@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F3DCDC] text-[#FFF5F5] font-sans antialiased selection:bg-[#9C414B] selection:text-white min-h-screen;
+  }
+
+  /* Form control base defaults */
+  input,
+  select,
+  textarea {
+    @apply rounded-xl focus:outline-none focus:ring-2 focus:ring-[#9C414B]/30 focus:border-[#9C414B] text-sm transition-all;
+  }
+}
+
+/* Theme input helpers */
+.input-maroon {
+  background-color: #300C13 !important;
+  border-color: #5E1E2A !important;
+  color: #FFF5F5 !important;
+}
+
+.input-light {
+  background-color: #ffffff !important;
+  border-color: #d6d3d1 !important;
+  color: #1c1917 !important;
+}
+
+/* Glassmorphism & Maroon Glow utilities */
+.maroon-shell-gradient {
+  background: linear-gradient(145deg, #42141B 0%, #3B1218 45%, #2F0C13 100%);
+}
+
+.maroon-card-gradient {
+  background: linear-gradient(135deg, #4E1721 0%, #44141D 100%);
+}
+
+.maroon-hero-gradient {
+  background: linear-gradient(135deg, #8E3540 0%, #A2424E 50%, #7A2834 100%);
+}
+
+.maroon-card-glow {
+  box-shadow: 0 10px 30px -5px rgba(36, 7, 12, 0.5);
+}
+
+.pill-tag {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold tracking-wide;
+}
+
+/* Print CSS styling for thermal receipt printer and standard A4 */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-area, .print-area * {
+    visibility: visible;
+  }
+  .print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: white !important;
+    color: black !important;
+  }
+}
+
+/* Custom scrollbar matching VINEWOOD deep maroon */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #2A0910;
+}
+::-webkit-scrollbar-thumb {
+  background: #551C26;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #84353F;
+}
+

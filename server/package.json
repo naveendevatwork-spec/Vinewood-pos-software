@@ -1,0 +1,22 @@
+{
+  "name": "vinewood-pos-server",
+  "version": "2.0.0",
+  "description": "VINEWOOD POS & Management System Backend",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "seed": "node src/db/seed.js",
+    "test": "node test/full-pos-test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "firebase": "^13.4.0",
+    "jsonwebtoken": "^9.0.2",
+    "sql.js": "^1.12.0",
+    "uuid": "^10.0.0"
+  }
+}
